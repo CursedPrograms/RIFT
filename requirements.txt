@@ -12,7 +12,7 @@ Jinja2==3.1.6
 MarkupSafe==3.0.3
 pyserial==3.5
 requests==2.33.1
-urllib3==2.6.3
+urllib3==2.8.0
 Werkzeug==3.1.8
 zeroconf==0.148.0
 pytest
