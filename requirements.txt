@@ -13,7 +13,7 @@ MarkupSafe==3.0.3
 pyserial==3.5
 requests==2.33.1
 urllib3==2.6.3
-Werkzeug==3.1.8
+Werkzeug==3.1.9
 zeroconf==0.148.0
 pytest
 hindsight-client==0.10.2
